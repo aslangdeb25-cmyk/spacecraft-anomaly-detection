@@ -1,5 +1,7 @@
 # Spacecraft Telemetry Anomaly Detection (NASA SMAP & MSL)
 
+**Live Demo:** [Launch the Interactive Streamlit App](https://spacecraft-anomaly-detection-lwc2faqhn9aack6jlezyw6.streamlit.app)
+
 An end-to-end multivariate time-series anomaly detector built on real telemetry from NASA's **SMAP** satellite and **Curiosity (MSL)** rover, featuring baseline comparisons, alert-rate auditing, dynamic thresholding, and an interactive Streamlit dashboard.
 
 ## Why This Matters
